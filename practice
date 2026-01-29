@@ -1,0 +1,6 @@
+# !/bin/bash
+this is my practice file
+
+echo "Hello, World!"
+echo "This is a practice script."
+echo "Goodbye, World!"
